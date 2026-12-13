@@ -61,12 +61,39 @@ Capacitar os participantes a compreender, analisar e aplicar estratégias técni
 
 ## 7. Avaliação
 
-A avaliação é continuada, considerando a participação nas questões propostas e nas discussões em aula, e processual, por meio de um trabalho em grupo desenvolvido ao longo do curso.
+A avaliação é contínua, considerando o desempenho do estudante nas atividades desenvolvidas ao longo do semestre.
 
-- **Apresentação:** 30 minutos de apresentação e 30 minutos de discussão. São considerados o conteúdo técnico, a clareza, o raciocínio crítico, a inovação e a capacidade de envolver os ouvintes.
-- **Artigo:** 1 artigo no padrão SBC, com no mínimo 8 páginas.
+> [!CAUTION]
+> **Prazos sem tolerância**
+> - **Relatórios dos seminários (RS):** entrega individual pelo Teams até o encontro seguinte ao seminário (7 dias). **Relatório fora do prazo não é aceito e recebe nota zero.**
+> - **Trabalho da disciplina (TD):** entrega da versão escrita até 06/07/2027. **Não será aceito trabalho entregue após essa data.**
 
-**Nota final = (Apresentação + Artigo + Participação em aula) / 3**
+| Atividade | Descrição | Peso |
+|:----------|:----------|:----:|
+| Participação e debates (PD) | Engajamento nas discussões e nos debates das aulas. | 1,0 |
+| Relatórios técnicos dos seminários (RS) | Relatórios individuais dos seminários dos outros grupos (regras em 7.1). | 2,0 |
+| Trabalho da disciplina (TD) | Trabalho em grupo, entregue como artigo técnico no formato SBC até 06/07/2027. **Não será aceito trabalho entregue após essa data.** | 4,0 |
+| Apresentação oral e arguição (AP) | Seminário do grupo: 30 minutos de apresentação e 25 minutos de discussão. | 2,0 |
+| Atividades de laboratório (AL) | Três atividades práticas da Unidade 2. | 1,0 |
+
+**Nota Final = PD + RS + TD + AP + AL** (máximo de 10,0 pontos). Aprovação com Nota Final igual ou superior a 5,0 e frequência mínima de 75%.
+
+### 7.1 Relatórios dos seminários (RS)
+
+- **Entrega individual:** cada aluno entrega os próprios relatórios. Não se aceita relatório em grupo.
+- **Quais seminários:** um relatório para cada seminário apresentado pelos **outros grupos**. O seminário do próprio grupo não exige relatório, porque já é avaliado na apresentação (AP).
+- **Tamanho e conteúdo:** no máximo 1 página, com conceitos, contribuições, aplicações e análise crítica.
+- **Onde entregar:** obrigatoriamente pelo **Teams**.
+- **Prazo:** até o encontro seguinte ao seminário (7 dias). **Não se aceita entrega fora do prazo**: o relatório não entregue no prazo recebe nota zero.
+- **Nota RS:** média dos relatórios, calculada sobre o total de seminários menos o seminário do grupo do aluno.
+
+| Seminário | Data | Prazo do relatório |
+|:---------:|:----:|:------------------:|
+| 1 | 08/06/2027 | 15/06/2027 |
+| 2 | 15/06/2027 | 22/06/2027 |
+| 3 | 22/06/2027 | 29/06/2027 |
+| 4 | 29/06/2027 | 06/07/2027 |
+| 5 | 06/07/2027 | 13/07/2027 |
 
 ---
 
