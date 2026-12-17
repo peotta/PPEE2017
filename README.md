@@ -65,16 +65,17 @@ A avaliação é contínua, considerando o desempenho do estudante nas atividade
 
 > [!CAUTION]
 > **Prazos sem tolerância**
-> - **Relatórios dos seminários (RS):** entrega individual pelo Teams até o encontro seguinte ao seminário (7 dias). **Relatório fora do prazo não é aceito e recebe nota zero.**
-> - **Trabalho da disciplina (TD):** entrega da versão escrita até 06/07/2027. **Não será aceito trabalho entregue após essa data.**
+> - **Laboratórios (AL):** entrega individual pelo Teams até 15 dias após a aula (Aula 5: 28/04/2027, Aula 6: 05/05/2027, Aula 7: 12/05/2027). **Relatório não entregue no prazo recebe nota zero, sem prorrogação.**
+> - **Relatórios dos seminários (RS):** entrega individual pelo Teams até o encontro seguinte ao seminário (7 dias). **Relatório não entregue no prazo recebe nota zero, sem prorrogação.**
+> - **Trabalho da disciplina (TD):** entrega da versão escrita até 06/07/2027. **Não há prorrogação: trabalho entregue após essa data não é aceito.**
 
 | Atividade | Descrição | Peso |
 |:----------|:----------|:----:|
 | Participação e debates (PD) | Engajamento nas discussões e nos debates das aulas. | 1,0 |
 | Relatórios técnicos dos seminários (RS) | Relatórios individuais dos seminários dos outros grupos (regras em 7.1). | 2,0 |
-| Trabalho da disciplina (TD) | Trabalho em grupo, entregue como artigo técnico no formato SBC até 06/07/2027. **Não será aceito trabalho entregue após essa data.** | 4,0 |
+| Trabalho da disciplina (TD) | Trabalho em grupo, entregue como artigo técnico no formato SBC até 06/07/2027. **Não há prorrogação: trabalho entregue após essa data não é aceito.** | 4,0 |
 | Apresentação oral e arguição (AP) | Seminário do grupo: 30 minutos de apresentação e 25 minutos de discussão. | 2,0 |
-| Atividades de laboratório (AL) | Três atividades práticas da Unidade 2. | 1,0 |
+| Atividades de laboratório (AL) | Três atividades práticas da Unidade 2, com prazo de 15 dias após a aula, sem prorrogação (regras em 7.2). | 1,0 |
 
 **Nota Final = PD + RS + TD + AP + AL** (máximo de 10,0 pontos). Aprovação com Nota Final igual ou superior a 5,0 e frequência mínima de 75%.
 
@@ -84,7 +85,7 @@ A avaliação é contínua, considerando o desempenho do estudante nas atividade
 - **Quais seminários:** um relatório para cada seminário apresentado pelos **outros grupos**. O seminário do próprio grupo não exige relatório, porque já é avaliado na apresentação (AP).
 - **Tamanho e conteúdo:** no máximo 1 página, com conceitos, contribuições, aplicações e análise crítica.
 - **Onde entregar:** obrigatoriamente pelo **Teams**.
-- **Prazo:** até o encontro seguinte ao seminário (7 dias). **Não se aceita entrega fora do prazo**: o relatório não entregue no prazo recebe nota zero.
+- **Prazo:** até o encontro seguinte ao seminário (7 dias). **Não há prorrogação**: o relatório não entregue no prazo recebe nota zero.
 - **Nota RS:** média dos relatórios, calculada sobre o total de seminários menos o seminário do grupo do aluno.
 
 | Seminário | Data | Prazo do relatório |
@@ -94,6 +95,17 @@ A avaliação é contínua, considerando o desempenho do estudante nas atividade
 | 3 | 22/06/2027 | 29/06/2027 |
 | 4 | 29/06/2027 | 06/07/2027 |
 | 5 | 06/07/2027 | 13/07/2027 |
+
+### 7.2 Laboratórios (AL)
+
+- **Entrega individual:** obrigatoriamente pelo **Teams**, em PDF.
+- **Prazo:** 15 dias após a aula do laboratório. **Não há prorrogação**: o relatório não entregue no prazo recebe nota zero.
+
+| Laboratório | Aula | Prazo do relatório |
+|:-:|:-:|:-:|
+| 01 | Aula 5: 13/04/2027 | 28/04/2027 |
+| 02 | Aula 6: 20/04/2027 | 05/05/2027 |
+| 03 | Aula 7: 27/04/2027 | 12/05/2027 |
 
 ---
 
